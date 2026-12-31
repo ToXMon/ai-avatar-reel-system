@@ -1,0 +1,8 @@
+# Generated media stays out of the repo. Prompts and manifests are the reference.
+*.mp4
+*.mov
+*.wav
+*.mp3
+assets/
+exports/
+.DS_Store

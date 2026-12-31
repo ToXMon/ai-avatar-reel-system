@@ -1,0 +1,22 @@
+chunk,beat,duration_setting_s,dialogue_words,filename,status,qc_notes,dialogue
+01A,Hook Variant A,6,14,01A_hook_number.mp4,not generated,,I budgeted twenty-five hundred dollars for an AI PC that cannot hold the AI.
+01B,Hook Variant B,8,18,01B_hook_person.mp4,not generated,,"I'm an engineer in New Jersey building a local AI server, and Meta just broke my shopping list."
+01C,Hook Variant C,8,15,01C_hook_consequence.mp4,not generated,,"If you're buying a graphics card for local AI in 2027, memory now beats speed."
+02,Protagonist,8,15,02_protagonist.mp4,not generated,,"I'm Tolulope, a staff engineer in New Jersey, hunting an RTX 5080 desktop for months."
+03,The Turn,6,12,03_the_turn.mp4,not generated,,"Fast, new, and inside my budget. Then Meta released Muse Glimmer 1.5."
+04,Model Size,6,10,04_model_size.mp4,not generated,,"Thirty billion parameters, open weights, built for coding and agents."
+05,What It Does,6,11,05_what_it_does.mp4,not generated,,"It reads text and screenshots, and runs on your own machine."
+06,Privacy And Trap Setup,6,10,06_trap_setup.mp4,not generated,,Your files never leave the building. Here is the trap.
+07,Mechanism Size,6,10,07_mechanism_size.mp4,not generated,,"Even compressed to four-bit, the model is about nineteen gigabytes."
+08,Target Hardware,6,13,08_target_hardware.mp4,not generated,,"Meta built it for a twenty-four gigabyte card, or a thirty-two gigabyte Mac."
+09,Analogy,8,13,09_analogy.mp4,not generated,,The 5080 I wanted? Sixteen gigabytes. The suitcase is bigger than the trunk.
+10,Proof Numbers 1,6,9,10_proof_numbers_1.mp4,not generated,,Watch the numbers. Nineteen gigabyte download. Twenty-four gigabyte target.
+11,Proof Numbers 2,6,11,11_proof_numbers_2.mp4,not generated,,The 5080 spec sheet says sixteen. The older 3090 carries twenty-four.
+12,Proof Payoff,6,12,12_proof_payoff.mp4,not generated,,The older card fits the new model. The new card does not.
+13,Stakes,8,15,13_stakes.mp4,not generated,,This is where local AI is going. Agents that see your screen and work offline.
+14,Gate,6,11,14_gate.mp4,not generated,,"But if the model cannot fit in memory, nothing else matters."
+15,Punch Line,4,7,15_punch_line.mp4,not generated,,Fit is the gate. Speed is second.
+16,Caveat 1,8,13,16_caveat_1.mp4,not generated,,"The honest part: the 5080 is still faster, and runs smaller models beautifully."
+17,Caveat 2,6,12,17_caveat_2.mp4,not generated,,"A tighter fourteen-gigabyte squeeze exists, but you trade quality and breathing room."
+18,Close Question,8,14,18_close_question.mp4,not generated,,"So for 2027, which would you buy? The faster sixteen, or the older twenty-four?"
+19,Close Hold,6,9,19_close_hold.mp4,not generated,,"Tell me below, because I still have to choose."
