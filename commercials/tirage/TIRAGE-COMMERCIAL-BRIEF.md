@@ -35,7 +35,7 @@ Root cause: the agent was given a vibe, not a job. No single promise, no continu
 
 ## The job
 
-Produce a 32 to 38 second vertical commercial for TIRAGE, a tool that restyles a photo of your actual room in a chosen style, no signup. The viewer must believe one thing by the end: that is her real room, restyled, in seconds. Every decision serves that belief. If a shot does not build it, cut the shot.
+Produce a 32 to 38 second vertical commercial for TIRAGE, a tool that restyles a photo of your actual room in a chosen style. [VERIFY 2027-01-01: Google sign-in was required in a live session, so do not claim no signup unless the owner confirms a guest path.] The viewer must believe one thing by the end: that is her real room, restyled, in seconds. Every decision serves that belief. If a shot does not build it, cut the shot.
 
 Audience: renters and new homeowners about to spend real money on furniture. Tone: a friend showing you something that just worked, not an announcer.
 
@@ -73,7 +73,7 @@ She says, voiceover: "Same room. Same windows. That is my sofa, restyled."
 Reaction insert, 1 second maximum, small smile, not wide eyes.
 
 **Shot 5, 0:20 to 0:26, range, split screen: presenter lower half, room upper half.**
-She says: "Midcentury. Traditional. Memphis. Four rooms, one photo, no signup."
+She says: "Midcentury. Traditional. Memphis. Four rooms, one photo. [Do not add a no-signup claim; sign-in gate unverified.]"
 Action: room restyle swaps on each word, same angle every time. Each swap is a hard cut on the word, no morphing furniture.
 
 **Shot 6, 0:26 to 0:31, honest beat, presenter full frame.**
