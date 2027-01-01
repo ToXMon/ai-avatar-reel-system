@@ -117,3 +117,17 @@ End card, final 2 seconds only: TIRAGE, "See your room before you spend.", "Join
 ## Iteration protocol
 
 Generate shots 1, 4 and 7 first. Shot 4 is the whole commercial: if the same-room proof does not convince, fix that before generating anything else. Change one variable per revision, hook or proof or close, never all three. Judge trial variants on completion rate and profile taps, not likes.
+
+---
+
+# ADDENDUM 2027-01-01: WHY CUT 2 STILL FAILED, AND THE PRODUCTION ARCHITECTURE
+
+Cut 2 fixed the same-room proof, brand timing and caption chunking. It still failed the end phone screen (blurred blank screen held for about 7 seconds), kept a static app card with a caption over the button and a "no signup" line that a live Google sign-in contradicts, and held a silent smiling presenter for roughly 4 seconds mid-close.
+
+Root cause: the agent is being asked to make the video model do three different jobs. Split them.
+
+1. **Flow generates people and rooms only.** Presenter, dialogue, room restyles from the same room frame. Phone screens in generated footage are blank, dark or turned away. Never prompt Flow for legible UI, app screens or text. It will blur or invent them every time, no matter how the prompt is worded.
+2. **The editor composites every screen.** Real app captures, or the restyled room still, are tracked into the phone in the edit (ffmpeg, AdaL, CapCut). Generate the presenter holding the phone steady, screen facing camera, slight movement only, then composite. Proof of method: tirage-cut2-phone-fixed.mp4, boho room composited into the end phone screen with a tracked overlay.
+3. **The agent QCs frames against the reject gates before delivering.** Extract frames at every cut, check same-room match, caption overlaps, static holds, claim accuracy. A cut that fails a gate is not delivered as finished.
+
+Context rule: the tirage-ios repo is product code. Its branches and PRs describe app features, not commercial assets, claims or screens. The agent needs this brief plus real screen captures in hand. Paraphrasing the brief through chat messages loses the gates, and the model fills the gaps with invention.
